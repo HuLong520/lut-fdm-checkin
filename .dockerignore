@@ -1,0 +1,10 @@
+data
+pic
+__pycache__
+*.pyc
+.git
+.env
+panel.log
+panel.err
+web/node_modules
+web/dist
